@@ -1,0 +1,51 @@
+[
+  {
+    "id": "",
+    "source_url": "",
+    "source_urls": [],
+    "programme_name": "",
+    "description": "",
+    "programme_objective": "",
+
+    "eligible_parties": [],
+    "eligibility_criteria": [],
+    "property_requirements": [],
+
+    "minimum_funding_amount": "",
+    "maximum_funding_amount": "",
+    "funding_type": "",
+    "interest_rate": "",
+    "funding_coverage": "",
+    "total_budget": "",
+    "funding_sources": [],
+
+    "programme_duration": "",
+    "loan_duration": "",
+    "completion_delay_consequences": "",
+    "post_completion_obligations": "",
+    "energy_performance_targets": "",
+
+    "eligible_interventions": [],
+
+    "managing_body": "",
+    "announcement_date": "",
+    "source": [],
+    "additional_details": "",
+
+    "loan_provider": {
+      "primary_provider_name": "",
+      "primary_provider_url": "",
+      "provider_type": ""
+    },
+
+    "loan_mechanics": {
+      "loan_purpose": "",
+      "disbursement_type": "",
+      "repayment": {
+        "repayment_frequency": "",
+        "repayment_method": "",
+        "grace_period": ""
+      }
+    }
+  }
+]
